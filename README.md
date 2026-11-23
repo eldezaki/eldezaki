@@ -87,7 +87,7 @@ I'm still exploring the programming side of things, so expect more experiments, 
 - My dream is to build my own indie game development team someday.
 - I love Japanese songs.
   
-  [![Last.fm Currently Playing](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=eldezaki&theme=nord&bg_color=0d1117&radius=0&count=1)](https://www.last.fm/user/eldezaki)
+  [![Last.fm Currently Playing](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=eldezaki&theme=nord&bg_color=0d1117&radius=0&count=1)](https://listenbrainz.org/user/eldezaki/)
 - Here is my Steam profile if you wanna game together :D
 
   <a href="https://steamcommunity.com/id/eldezaki">
